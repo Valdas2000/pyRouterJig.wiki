@@ -6,6 +6,7 @@ In case of the router bit V14 D12.7 there are following:
 6.82
 10.83
 14.84
+
 PyRouterJig pick up the perfect fit closed to the bit depth value. You can expect weak join in case the bit depth is less than overhead and tight if it is greater.
  
 In case join tolerance is tiny small (the gap is less than 0.01mm or 1/32") the template display only a single value.
